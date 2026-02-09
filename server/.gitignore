@@ -1,0 +1,8 @@
+# Binary
+server
+
+# Logs
+*.log
+
+# Environment
+# .env

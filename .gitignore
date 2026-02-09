@@ -1,0 +1,23 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/*
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment variables
+# .env
+.env.local
+.env.*.local
+
+# pnpm local store (when store-dir is set to project dir)
+.pnpm-store
+
+# Release (Electron build output)
+release/
