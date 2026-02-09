@@ -33,6 +33,12 @@ Download the desktop application from Installer.
 Tesla Energy Service-0.0.0-arm64.dmg
 ```
 
+> Important Note: Since this is not an official App in Mac, your Mac may show it is from an unidentified developer and cannot open it. If this happens, please run this command to release the Mac Installer in your local env, and then you can open it.
+
+```bash
+./deploy.sh electron # there will have a release folder in your root folder, and you can open the app from there
+```
+
 ### Local Demo
 
 #### Prerequisites
