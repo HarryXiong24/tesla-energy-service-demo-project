@@ -32,7 +32,7 @@ const SiteLayout = observer(() => {
       ref={containerRef}
       className={`mb-2 flex-1 rounded-lg border ${
         hasDevices
-          ? 'border-border overflow-x-auto bg-white p-4 dark:bg-zinc-900'
+          ? 'border-border dark:bg-muted/30 overflow-x-auto bg-white p-4'
           : 'bg-muted/30 flex items-center justify-center'
       }`}
     >
@@ -47,7 +47,7 @@ const SiteLayout = observer(() => {
               </span>
             </div>
 
-            <div className="mb-1 flex items-end" style={{ width: MAX_SITE_WIDTH * scale }}>
+            <div className="mb-1 flex" style={{ width: MAX_SITE_WIDTH * scale }}>
               <span className="text-muted-foreground text-xs">0ft</span>
               <div className="flex-1" />
               <span className="text-muted-foreground text-xs">50ft</span>

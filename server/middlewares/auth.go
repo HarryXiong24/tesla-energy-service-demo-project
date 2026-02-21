@@ -75,7 +75,7 @@ type Claims struct {
 }
 
 func GenerateToken(id int64, email string) (string, error) {
-	// token expires in 24 hours
+	// token expires in 6 hours
 	expirationTime := time.Now().Add(6 * time.Hour)
 	jwtSecret := getJwtSecret()
 

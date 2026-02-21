@@ -29,7 +29,7 @@ const SiteConfigurationPage = observer(() => {
           <h1 className="text-xl font-bold">
             {siteConfigureStore.currentPlanName ? siteConfigureStore.currentPlanName : 'Unsaved Plan'}
           </h1>
-          <p className="py-2 text-sm text-muted-foreground">
+          <p className="text-muted-foreground py-2 text-sm">
             Configure your industrial energy battery site layout. If you want to save your plan, please sign in first.
           </p>
         </div>
@@ -62,7 +62,7 @@ const SiteConfigurationPage = observer(() => {
       <div className="grid grid-cols-5 gap-6">
         <div className="col-span-2">
           <h2 className="mb-2 text-sm font-bold">Battery Devices</h2>
-          <div className="mb-2 grid grid-cols-2 gap-4">
+          <div className="mb-2 grid grid-cols-1 gap-4 md:grid-cols-2">
             {siteConfigureStore.devices.map((device) => (
               <DeviceCard key={device.device_id} device={device} />
             ))}
